@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Colágeno + TCM + Glicina</title>
-<meta name="description" content="Colágeno hidrolisado + TCM de coco + glicina em doses reais, sem açúcar. Pote de 350 g.">
+<title>Athelas Fit – Kit Mente &amp; Memória</title>
+<meta name="description" content="Kit Athelas Fit com Ômega-3, Lion's Mane, Vitamina B12, Vitamina D3 e Fit Hair.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,400;0,600;0,700;0,800;0,900;1,900&display=swap" rel="stylesheet">
 <style>
-/* VOICE: sereno, premium, direto — página de vendas no modelo da Prato Leve
-   IDEA: o rótulo verde-floresta do pote Synsera sobre pedra cor de areia
-   PICTURE: o pote derramando o pó, os ingredientes em círculo
-   COLOUR and TYPE: verde-floresta #1f4a3a, areia #e9dcc2, creme #faf7f1; Nunito 900
-   LAYOUT: uma coluna no celular, duas colunas e grades no computador */
-:root{color-scheme:light;--bg:#faf7f1;--ink:#14231c;--soft:#4b5650;--g:#1f4a3a;--g2:#2f6b53;--lime:#e9dcc2;--lime2:#f3ece0;--card:#fff;--line:#e7e0d3;--red:#d9483b}
+/* VOICE: limpo, confiante, de farmácia premium — mesmo modelo das outras páginas
+   IDEA: a prateleira de potes brancos da Athelas Fit, cada um com sua cor
+   PICTURE: a linha completa de potes sobre a pedra, com luz de janela
+   COLOUR and TYPE: verde-folha #1e4d2b do logo, verde-claro #dcecc9, branco; cores de cada rótulo nos selos; Nunito 900
+   LAYOUT: uma coluna no celular, duas colunas e grade de produtos no computador */
+:root{color-scheme:light;--bg:#fafaf7;--ink:#15241a;--soft:#4d574f;--g:#1e4d2b;--g2:#3f8a3a;--lime:#dcecc9;--lime2:#eef5e6;--card:#fff;--line:#e3e8dc;--red:#d9483b}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
@@ -205,8 +205,6 @@ footer{text-align:center;color:var(--soft);font-size:14px;padding:28px 18px 40px
 
 
 /* COLÁGENO */
-.hero h1 .hl{white-space:normal!important}
-.big small{font-size:.42em;letter-spacing:0;margin-left:4px}.big{white-space:nowrap}
 .ben-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;margin-top:36px;text-align:left}
 .ben-img{border-radius:26px;width:100%;box-shadow:0 22px 40px -26px rgba(20,35,28,.55)}
 .ben{list-style:none;margin:0;padding:0;display:grid;gap:14px}
@@ -218,6 +216,19 @@ footer{text-align:center;color:var(--soft);font-size:14px;padding:28px 18px 40px
 @media(max-width:900px){.ben-grid{grid-template-columns:1fr}.cmp3{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.cmp3 .perfil{display:none}}
 @media(max-width:640px){.cmp3{grid-template-columns:1fr}}
 
+/* KIT */
+.prods{display:flex;flex-wrap:wrap;justify-content:center;gap:22px;margin-top:40px}
+.prod{flex:0 1 300px;background:#fff;border:1.5px solid var(--line);border-radius:24px;overflow:hidden;text-align:left;box-shadow:0 16px 34px -26px rgba(20,40,25,.5);display:flex;flex-direction:column}
+.prod img{width:100%;aspect-ratio:1/1;object-fit:cover;background:#f2f2ee}
+.prod .pi{padding:18px 20px 22px}
+.prod h3{font-size:23px;color:var(--c)}
+.prod .spec{font-weight:800;font-size:14.5px;color:var(--soft);margin-top:3px}
+.prod p{font-size:15.5px;color:var(--soft);margin-top:10px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.tags span{background:color-mix(in srgb,var(--c) 12%,#fff);color:var(--c);font-weight:800;font-size:13px;padding:4px 11px;border-radius:99px}
+.k-b12{--c:#7a1f5c}.k-d3{--c:#d9600b}.k-omega{--c:#0f7d7a}.k-lion{--c:#8a6436}.k-hair{--c:#c4204d}
+.ben li b{color:var(--g)}
+.note{max-width:820px;margin:26px auto 0;font-size:14px;color:var(--soft);text-align:center;line-height:1.5}
 /* RESPONSIVO */
 .mb{display:none}@media(max-width:600px){.mb{display:inline}}
 @media(max-width:900px){
@@ -262,131 +273,120 @@ footer{text-align:center;color:var(--soft);font-size:14px;padding:28px 18px 40px
  <div class="wrap">
   <div class="hero-grid">
    <div class="txt">
-    <h1>O colágeno que você toma importa.<br><span class="hl">O que vem junto também.</span></h1>
-    <p class="sub">Colágeno hidrolisado bovino com <span class="num">TCM</span> de coco e glicina em doses reais. Sem açúcar, adoçado com fruta-do-monge, para dissolver na sua bebida favorita.</p>
+    <h1>Mente afiada, energia e beleza<br><span class="hl">em um só kit.</span></h1>
+    <p class="sub">O Kit Mente &amp; Memória Athelas Fit junta <span class="num">5</span> suplementos que se completam: Ômega-3, Lion's Mane, Vitamina B12, Vitamina D3 e Fit Hair.</p>
     <div class="badges">
-     <div><svg><use href="#leaf"/></svg>Ingredientes<br>naturais</div>
-     <div><svg><use href="#clock"/></svg>Resultados em<br>4 a 6 semanas</div>
-     <div><svg><use href="#cart"/></svg>Fácil de usar<br>no dia a dia</div>
+     <div><svg><use href="#leaf"/></svg>5 suplementos<br>em 1 kit</div>
+     <div><svg><use href="#clock"/></svg>60 unidades<br>em cada pote</div>
+     <div><svg><use href="#cart"/></svg>Tudo em um<br>só pedido</div>
     </div>
     <ul class="checks">
-     <li><i class="ck"><svg><use href="#chk"/></svg></i>Energia mais estável.</li>
-     <li><i class="ck"><svg><use href="#chk"/></svg></i>Pele, cabelo e unhas cuidados.</li>
-     <li><i class="ck"><svg><use href="#chk"/></svg></i><span>Zero açúcar adicionado.</span></li>
+     <li><i class="ck"><svg><use href="#chk"/></svg></i>Mais foco e clareza mental.</li>
+     <li><i class="ck"><svg><use href="#chk"/></svg></i>Energia para o dia a dia.</li>
+     <li><i class="ck"><svg><use href="#chk"/></svg></i><span>Cabelo, pele e unhas cuidados.</span></li>
     </ul>
    </div>
    <div class="hero-pic">
-    <img class="hero-img" src="img/hero.webp" width="1100" height="805" alt="Pote de Colágeno + TCM + Glicina Synsera Labs aberto, com o pó saindo">
+    <img class="hero-img" src="img/linha.webp" width="1100" height="1100" alt="Linha Athelas Fit: Ômega-3, Fit Hair, Lion's Mane, Vitamina B12 e Vitamina D3">
     <a class="cta" href="#oferta"><svg><use href="#cartw"/></svg><i class="sep"></i><span>Aproveitar<br>promoção</span><svg><use href="#arrow"/></svg></a>
    </div>
   </div>
  </div>
 </header>
 
-<!-- BENEFÍCIOS -->
+<!-- O QUE VEM NO KIT -->
 <section class="band">
  <div class="wrap center">
-  <h2 style="font-size:clamp(30px,4vw,46px)">Forte por dentro. <br class="mb"><span class="hl">Aparece por fora.</span></h2>
-  <div class="ben-grid">
-   <img class="ben-img" src="img/pack.webp" width="1000" height="773" alt="Potes de Colágeno + TCM + Glicina Synsera Labs" loading="lazy">
-   <ul class="ben">
-    <li><i class="ck"><svg><use href="#chk"/></svg></i>Cuida da pele, do cabelo e das unhas</li>
-    <li><i class="ck"><svg><use href="#chk"/></svg></i>Apoia articulações e tendões</li>
-    <li><i class="ck"><svg><use href="#chk"/></svg></i>Energia mais estável, sem estimulantes</li>
-    <li><i class="ck"><svg><use href="#chk"/></svg></i>Melhor recuperação depois do exercício</li>
-    <li><i class="ck"><svg><use href="#chk"/></svg></i>Sem açúcar: adoçado com fruta-do-monge</li>
-    <li><i class="ck"><svg><use href="#chk"/></svg></i>Indicado para dietas low carb e cetogênica</li>
-   </ul>
+  <span class="pill">Dentro do kit</span>
+  <h2 style="font-size:clamp(30px,4vw,46px)">5 suplementos. <br class="mb"><span class="hl">Um cuidado completo.</span></h2>
+  <div class="prods">
+   <article class="prod k-omega"><img src="img/p-omega.webp" width="700" height="947" alt="Ômega-3 EPA e DHA Athelas Fit" loading="lazy"><div class="pi"><h3>Ômega-3 EPA &amp; DHA</h3><p class="spec">60 cápsulas · 1000 mg</p><p>Os ácidos graxos EPA e DHA apoiam a saúde do cérebro, do coração e da visão.</p><div class="tags"><span>Cérebro</span><span>Coração</span><span>Visão</span></div></div></article>
+   <article class="prod k-lion"><img src="img/p-lion.webp" width="345" height="665" style="object-position:50% 35%" alt="Lion's Mane 2000 mg Athelas Fit" loading="lazy"><div class="pi"><h3>Lion's Mane 2000 mg</h3><p class="spec">60 cápsulas · Juba de leão</p><p>O cogumelo juba de leão é usado há séculos para apoiar a memória e a concentração.</p><div class="tags"><span>Foco</span><span>Memória</span><span>Clareza mental</span></div></div></article>
+   <article class="prod k-b12"><img src="img/p-b12.webp" width="700" height="996" alt="Vitamina B12 Athelas Fit" loading="lazy"><div class="pi"><h3>Vitamina B12</h3><p class="spec">60 comprimidos · 500 µg</p><p>Cianocobalamina que contribui para a energia, o foco e o metabolismo. Sem glúten e sem lactose.</p><div class="tags"><span>Energia</span><span>Foco</span><span>Metabolismo</span></div></div></article>
+   <article class="prod k-d3"><img src="img/p-d3.webp" width="700" height="905" alt="Vitamina D3 2000 UI Athelas Fit" loading="lazy"><div class="pi"><h3>Vitamina D3</h3><p class="spec">60 comprimidos · 2000 UI</p><p>A "vitamina do sol", que apoia a imunidade, a saúde dos ossos e a disposição.</p><div class="tags"><span>Imunidade</span><span>Saúde óssea</span><span>Mais energia</span></div></div></article>
+   <article class="prod k-hair"><img src="img/p-hair.webp" width="700" height="996" alt="Fit Hair pele, cabelo e unhas Athelas Fit" loading="lazy"><div class="pi"><h3>Fit Hair</h3><p class="spec">60 cápsulas · 500 mg</p><p>Biotina, zinco, selênio, aminoácidos e vitaminas para cabelos mais fortes, unhas resistentes e pele saudável.</p><div class="tags"><span>Cabelos</span><span>Unhas</span><span>Pele</span></div></div></article>
   </div>
  </div>
 </section>
 
-<!-- INGREDIENTES -->
+<!-- BENEFÍCIOS -->
 <section class="band tint">
  <div class="wrap center">
-  <span class="pill">Dentro do pote</span>
-  <h2 style="font-size:clamp(30px,4vw,46px)">Três ingredientes. Uma estrutura.</h2>
-  <p class="sub">Doses reais em cada medida, sem enchimento.</p>
-  <div class="cats">
-   <div class="cat"><img class="round" src="img/r-colageno.webp" width="400" height="280" alt="Colágeno hidrolisado em pó" loading="lazy"><div class="big">6.333<small>mg</small></div><h3>Colágeno hidrolisado</h3><p>Colágeno bovino <strong>fragmentado para facilitar a absorção</strong>. Apoia a pele, as articulações e os tendões.</p></div>
-   <div class="cat"><img class="round" src="img/r-coco.webp" width="210" height="210" alt="Coco aberto" loading="lazy"><div class="big">2.240<small>mg</small></div><h3>TCM de coco</h3><p>Triglicerídeos de cadeia média que dão <strong>energia rápida e limpa</strong> e mais clareza mental.</p></div>
-   <div class="cat"><img class="round" src="img/r-glicina.webp" width="200" height="180" alt="Glicina em pó" loading="lazy"><div class="big">1.493<small>mg</small></div><h3>Glicina</h3><p>Participa da <strong>produção do seu próprio colágeno</strong>, da recuperação e do descanso.</p></div>
-  </div>
-  <div class="duo">
-   <div class="item" style="text-align:left"><img class="round" src="img/r-monge.webp" width="190" height="160" style="object-position:35% 80%" alt="Fruta-do-monge" loading="lazy"><div><h3 class="title">Adoçado com fruta-do-monge</h3><p>Doçura natural, sem açúcar e sem picos de glicose. Fica gostoso no café, na água ou na vitamina.</p></div></div>
-   <div class="item" style="text-align:left"><img class="round" src="img/lata-round.webp" width="660" height="660" alt="Pote de colágeno com pó ao lado" loading="lazy"><div><div class="big">30 doses</div><h3 class="cap">Um mês de uso</h3><p>Pote de 350 g com cerca de 30 doses diárias de 11,7 g.</p></div></div>
-  </div>
-  <div class="more">
-   <h3>Para quem é:</h3>
-   <div class="chips">
-    <span>Quem sente <b>desconforto nas articulações</b></span><span>Quem quer cuidar de <b>pele, cabelo e unhas</b></span><span>Quem <b>pratica esporte</b></span>
-    <span>Pessoas com <b>mais de 30–35 anos</b></span><span>Quem busca <b>proteína funcional sem açúcar</b></span><span>Dietas <b>low carb e cetogênica</b></span>
-   </div>
+  <h2 style="font-size:clamp(30px,4vw,46px)">Por dentro e por fora, <br class="mb"><span class="hl">todos os dias.</span></h2>
+  <div class="ben-grid">
+   <img class="ben-img" src="img/flatlay.webp" width="1000" height="1000" alt="Suplementos Athelas Fit sobre uma mesa de madeira com cápsulas e comprimidos" loading="lazy">
+   <ul class="ben">
+    <li><i class="ck"><svg><use href="#chk"/></svg></i><span><b>Foco e concentração</b> com Lion's Mane e B12</span></li>
+    <li><i class="ck"><svg><use href="#chk"/></svg></i><span><b>Memória e clareza mental</b> com Lion's Mane e Ômega-3</span></li>
+    <li><i class="ck"><svg><use href="#chk"/></svg></i><span><b>Mais energia</b> com Vitamina B12 e Vitamina D3</span></li>
+    <li><i class="ck"><svg><use href="#chk"/></svg></i><span><b>Imunidade e ossos fortes</b> com Vitamina D3</span></li>
+    <li><i class="ck"><svg><use href="#chk"/></svg></i><span><b>Cérebro, coração e visão</b> com Ômega-3</span></li>
+    <li><i class="ck"><svg><use href="#chk"/></svg></i><span><b>Cabelo, pele e unhas</b> com Fit Hair</span></li>
+   </ul>
   </div>
   <div class="banner">
-   <h3>Dose real.<br>Nada de enchimento.</h3>
-   <p>Sem açúcar • Sem glúten • Sem lactose • Disponível nos sabores Mocha e Baunilha</p>
+   <h3>Um kit.<br>Cinco cuidados.</h3>
+   <p>Mente • Energia • Imunidade • Coração • Beleza</p>
   </div>
  </div>
 </section>
 
-<!-- PASSOS -->
+<!-- COMO USAR -->
 <section class="band">
  <div class="wrap">
   <div class="center">
-   <h2 style="font-size:clamp(32px,4.4vw,50px)">Um medidor por dia,<br><span class="hlg" style="text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px">do jeito que você preferir</span></h2>
+   <h2 style="font-size:clamp(32px,4.4vw,50px)">Simples de encaixar<br><span class="hlg" style="text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px">na sua rotina</span></h2>
   </div>
   <div class="steps-grid">
-   <img class="ben-img" style="max-width:340px;margin:0 auto" src="img/passo.webp" width="520" height="810" alt="Pote de Colágeno + TCM + Glicina Synsera Labs" loading="lazy">
+   <img class="ben-img" style="max-width:360px;margin:0 auto" src="img/p-omega.webp" width="700" height="947" alt="Ômega-3 Athelas Fit com cápsulas" loading="lazy">
    <div class="steps">
-    <div class="step"><h3><i>1</i>Encha o medidor</h3><p>Use o medidor que vem no pote e encha até a marca 15, o que dá 11,7 g por dia.</p></div>
-    <div class="step"><h3><i>2</i>Dissolva na sua bebida</h3><p>Misture em cerca de 250 ml de água, café, bebida vegetal, suco ou vitamina.</p></div>
-    <div class="step"><h3><i>3</i>Tome quando preferir</h3><p>Pode ser a qualquer hora do dia: a regularidade importa mais que o horário. Os primeiros resultados aparecem a partir da 4ª a 6ª semana de uso diário.</p></div>
+    <div class="step"><h3><i>1</i>Escolha um horário fixo</h3><p>Deixe os potes à vista, perto do café da manhã ou do almoço, para não esquecer nenhum.</p></div>
+    <div class="step"><h3><i>2</i>Tome com água e uma refeição</h3><p>Siga a dose indicada no rótulo de cada produto. Ômega-3 e Vitamina D3 são melhor absorvidos junto com a comida.</p></div>
+    <div class="step"><h3><i>3</i>Seja constante</h3><p>Os suplementos agem aos poucos. O resultado vem do uso todos os dias, não de um dia só.</p></div>
    </div>
   </div>
   <div class="perks">
-   <span><svg><use href="#leaf"/></svg>Sabores Mocha e Baunilha</span>
-   <span><svg><use href="#clock"/></svg>Primeiros resultados em 4 a 6 semanas</span>
-   <span><svg><use href="#lock"/></svg>Sem glúten e sem lactose</span>
+   <span><svg><use href="#leaf"/></svg>5 potes no kit</span>
+   <span><svg><use href="#clock"/></svg>60 unidades em cada pote</span>
+   <span><svg><use href="#lock"/></svg>Tudo em um só pedido</span>
   </div>
  </div>
 </section>
 
-<!-- PERFIL LIMPO -->
+<!-- COMPARE -->
 <section class="band tint compare">
  <div class="wrap center">
   <span class="pill">Compare</span>
-  <h2>Perfil <span class="hl hlg">limpo</span></h2>
-  <div class="cmp3">
+  <h2>Montar sozinho ou levar o <span class="hl hlg">kit completo?</span></h2>
+  <div class="cmp">
    <div class="col bad">
-    <h3>Não contém</h3>
+    <h3>Comprando cada um por conta</h3>
     <ul>
-     <li><i class="x"><svg><use href="#xx"/></svg></i>Açúcares adicionados</li>
-     <li><i class="x"><svg><use href="#xx"/></svg></i>Adoçantes artificiais</li>
-     <li><i class="x"><svg><use href="#xx"/></svg></i>Glúten</li>
-     <li><i class="x"><svg><use href="#xx"/></svg></i>Lactose</li>
-     <li><i class="x"><svg><use href="#xx"/></svg></i>Frutose</li>
+     <li><i class="x"><svg><use href="#xx"/></svg></i>Vários pedidos e várias marcas diferentes</li>
+     <li><i class="x"><svg><use href="#xx"/></svg></i>Dúvida sobre quais suplementos combinar</li>
+     <li><i class="x"><svg><use href="#xx"/></svg></i>Fácil esquecer de repor algum</li>
+     <li><i class="x"><svg><use href="#xx"/></svg></i>Cuida só de uma parte: ou mente, ou beleza</li>
     </ul>
    </div>
-   <img class="perfil" src="img/perfil.webp" width="370" height="810" alt="Pote de Colágeno + TCM + Glicina" loading="lazy">
    <div class="col good">
-    <span class="tag">Só o que importa</span>
-    <h3>Contém</h3>
+    <span class="tag">A escolha mais fácil</span>
+    <h3>Kit Athelas Fit</h3>
     <ul>
-     <li><i class="ok"><svg><use href="#chk"/></svg></i><span><b>Colágeno hidrolisado</b> bovino</span></li>
-     <li><i class="ok"><svg><use href="#chk"/></svg></i><span><b>TCM</b> de óleo de coco</span></li>
-     <li><i class="ok"><svg><use href="#chk"/></svg></i><span><b>Glicina</b> em alta concentração</span></li>
-     <li><i class="ok"><svg><use href="#chk"/></svg></i><span><b>Fruta-do-monge</b> para adoçar</span></li>
+     <li><i class="ok"><svg><use href="#chk"/></svg></i><span><b>5 suplementos</b> que se completam</span></li>
+     <li><i class="ok"><svg><use href="#chk"/></svg></i><span>Tudo da <b>mesma marca</b>, em um só pedido</span></li>
+     <li><i class="ok"><svg><use href="#chk"/></svg></i><span>Cuida de <b>mente, energia e imunidade</b></span></li>
+     <li><i class="ok"><svg><use href="#chk"/></svg></i><span>E também de <b>cabelo, pele e unhas</b></span></li>
+     <li><i class="ok"><svg><use href="#chk"/></svg></i><span><b>60 unidades</b> em cada pote</span></li>
     </ul>
    </div>
   </div>
   <div class="pay">
    <small>Tudo isso em um</small>
-   <h3><svg><use href="#leaf"/></svg>Pote de 350 g</h3>
+   <h3><svg><use href="#leaf"/></svg>Kit com 5 suplementos</h3>
    <div class="row">
-    <span><svg width="16" height="16" stroke="#fff"><use href="#clock"/></svg>Cerca de 30 doses</span>
-    <span><svg width="16" height="16" stroke="#fff"><use href="#leaf"/></svg>Sem açúcar</span>
-    <span><svg width="16" height="16" stroke="#fff"><use href="#lock"/></svg>Low carb e cetogênica</span>
+    <span><svg width="16" height="16" stroke="#fff"><use href="#clock"/></svg>60 unidades por pote</span>
+    <span><svg width="16" height="16" stroke="#fff"><use href="#leaf"/></svg>Mente e beleza</span>
+    <span><svg width="16" height="16" stroke="#fff"><use href="#lock"/></svg>Um só pedido</span>
    </div>
   </div>
  </div>
@@ -396,18 +396,18 @@ footer{text-align:center;color:var(--soft);font-size:14px;padding:28px 18px 40px
 <section class="band offer" id="oferta">
  <div class="wrap center">
   <h2>Não perca esta<br><em>oportunidade!</em></h2>
-  <p class="sub" style="color:var(--ink)">Colágeno hidrolisado + TCM de coco + glicina em doses reais, sem açúcar, para tomar todo dia na bebida que você já gosta.</p>
+  <p class="sub" style="color:var(--ink)">Ômega-3, Lion's Mane, Vitamina B12, Vitamina D3 e Fit Hair em um só kit, para cuidar da mente, da energia e da beleza todos os dias.</p>
   <div class="badges" style="margin:22px auto 0">
-   <div><svg><use href="#leaf"/></svg>Ingredientes<br>naturais</div>
-   <div><svg><use href="#clock"/></svg>Resultados em<br>4 a 6 semanas</div>
-   <div><svg><use href="#cart"/></svg>Fácil de usar<br>no dia a dia</div>
+   <div><svg><use href="#leaf"/></svg>5 suplementos<br>em 1 kit</div>
+   <div><svg><use href="#clock"/></svg>60 unidades<br>em cada pote</div>
+   <div><svg><use href="#cart"/></svg>Tudo em um<br>só pedido</div>
   </div>
   <div class="offer-grid">
-   <img class="hero-img" src="img/lata-po.webp" width="1000" height="668" alt="Pote de Colágeno + TCM + Glicina Synsera Labs" loading="lazy">
+   <img class="hero-img" src="img/linha.webp" width="1100" height="1100" alt="Kit Athelas Fit com 5 suplementos" loading="lazy">
    <div class="price-box">
-    <div class="flag">Colágeno + TCM<br>+ Glicina · 350 g</div>
+    <div class="flag">Kit completo<br>5 suplementos</div>
     <p class="today">Oferta especial</p>
-    <p class="price"><small>R$</small><span>49</span><sup>,90</sup></p>
+    <p class="price"><small>R$</small><span>69</span><sup>,90</sup></p>
     <a class="cta" href="#oferta"><svg><use href="#cartw"/></svg><i class="sep"></i><span>Aproveitar<br>promoção</span><svg><use href="#arrow"/></svg></a>
    </div>
   </div>
@@ -418,20 +418,18 @@ footer{text-align:center;color:var(--soft);font-size:14px;padding:28px 18px 40px
 <section class="band tint">
  <div class="wrap faq">
   <h2>Perguntas frequentes</h2>
-  <details><summary>Funciona mesmo?</summary><p>É um suporte nutricional progressivo: o efeito não é imediato e depende de constância. Tomando todos os dias, os primeiros resultados costumam aparecer a partir da 4ª a 6ª semana.</p></details>
-  <details><summary>Engorda ou tem açúcar?</summary><p>Não tem açúcar adicionado nem frutose. A doçura vem da fruta-do-monge, um adoçante natural sem calorias, e o produto é indicado para dietas low carb e cetogênica.</p></details>
-  <details><summary>Serve para ganhar massa muscular?</summary><p>Não. O colágeno não é uma proteína completa e não substitui um shake de proteína. A função dele é apoiar pele, articulações, tendões e recuperação.</p></details>
-  <details><summary>Qual é a origem? É seguro?</summary><p>O colágeno é de origem bovina e a fórmula segue padrões de segurança alimentar. Por ser de origem animal, não é indicado para vegetarianos e veganos.</p></details>
-  <details><summary>Pode causar desconforto digestivo?</summary><p>A maioria das pessoas tolera bem. Se a sua digestão é sensível, comece com meia dose nos primeiros dias.</p></details>
-  <details><summary>Posso tomar durante o jejum intermitente?</summary><p>Depende do seu objetivo. Se o foco é a autofagia, tome dentro da janela de alimentação. Se o foco é energia e controle metabólico, tome ao quebrar o jejum.</p></details>
-  <details><summary>Quantas doses vêm no pote?</summary><p>O pote tem 350 g. Com a dose diária de 11,7 g, rende cerca de 30 doses, ou seja, aproximadamente um mês de uso.</p></details>
-  <details><summary>Tem glúten ou lactose?</summary><p>Não. O glúten não foi detectado e a lactose fica abaixo de 100 mg/kg em análise de laboratório.</p></details>
+  <details><summary>O que vem no kit?</summary><p>5 potes Athelas Fit: Ômega-3 EPA &amp; DHA (60 cápsulas de 1000 mg), Lion's Mane (60 cápsulas de 2000 mg), Vitamina B12 (60 comprimidos de 500 µg), Vitamina D3 (60 comprimidos de 2000 UI) e Fit Hair (60 cápsulas de 500 mg).</p></details>
+  <details><summary>Posso tomar todos juntos?</summary><p>Sim. São suplementos com nutrientes diferentes que se completam. Siga a dose indicada no rótulo de cada um. Se você usa medicamentos, está grávida, amamentando ou tem alguma condição de saúde, converse antes com o seu médico.</p></details>
+  <details><summary>Qual o melhor horário para tomar?</summary><p>O mais importante é manter um horário fixo. Ômega-3 e Vitamina D3 são melhor absorvidos junto com uma refeição, por isso o café da manhã ou o almoço são boas opções.</p></details>
+  <details><summary>Em quanto tempo vejo resultados?</summary><p>Suplementos agem de forma gradual e o tempo varia de pessoa para pessoa. O que faz diferença é a constância: tomar todos os dias.</p></details>
+  <details><summary>Quanto tempo dura o kit?</summary><p>Cada pote tem 60 unidades. Quanto tempo dura depende da dose diária indicada no rótulo de cada produto.</p></details>
+  <details><summary>Tem glúten ou lactose?</summary><p>A Vitamina B12 é sem glúten e sem lactose, como indicado no rótulo. Para os outros produtos, confira a tabela e os ingredientes no rótulo de cada pote.</p></details>
   <div class="center" style="margin-top:28px"><a class="cta" href="#oferta"><svg><use href="#cartw"/></svg><i class="sep"></i><span>Aproveitar<br>promoção</span><svg><use href="#arrow"/></svg></a></div>
-  <p class="note">Não exceda a dose diária recomendada. Suplementos alimentares não substituem uma alimentação variada e equilibrada nem um estilo de vida saudável. Mantenha fora do alcance de crianças. Conserve em local fresco e seco, abaixo de 30 ºC e protegido da luz.</p>
+  <p class="note">Suplementos alimentares não substituem uma alimentação equilibrada e hábitos saudáveis. Não exceda a recomendação diária de consumo indicada nos rótulos. Mantenha fora do alcance de crianças. Gestantes, lactantes e pessoas com condições de saúde ou em uso de medicamentos devem consultar um profissional de saúde antes do uso.</p>
  </div>
 </section>
 
-<footer>© 2026, Colágeno + TCM + Glicina · Synsera Labs</footer>
+<footer>© 2026, Athelas Fit · Kit Mente &amp; Memória</footer>
 
 </body>
 </html>
